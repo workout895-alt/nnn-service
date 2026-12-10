@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#d9a441"/>
+  <rect width="64" height="10" fill="#11251f"/>
+  <rect y="54" width="64" height="10" fill="#11251f"/>
+  <rect x="52" y="18" width="12" height="12" fill="#b63a2b"/>
+  <text x="7" y="45" fill="#11251f" font-family="Arial Black, Arial, sans-serif" font-size="23" font-weight="900" letter-spacing="-1">NNN</text>
+</svg>
